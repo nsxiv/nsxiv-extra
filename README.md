@@ -36,6 +36,7 @@ merge conflicts or broken functionality on upgrade.
 | [import-marked](patches/import-marked) | Import list of files to mark at startup |
 | [multi-marks](patches/multi-marks) | Multiple marks for more granular `-o`|
 | [scroll-mode](patches/scroll-mode) | Open images in a single verticall scroll |
+| [window-drag](patches/window-drag) | Move window by mouse drag like in mpv |
 
 For patch submissions please use the following format:
 
